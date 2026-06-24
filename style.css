@@ -1,0 +1,224 @@
+/* Reset de Estilos Básicos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f8faf7; /* Fundo claro e limpo */
+    color: #2b2b2b;
+    line-height: 1.6;
+}
+
+/* Menu de Navegação */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #1e3f20; /* Verde-natureza escuro */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.navbar .logo {
+    color: #ffffff;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.navbar .logo span {
+    color: #f1c40f; /* Detalhe em amarelo-ouro */
+}
+
+.navbar .menu {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar .menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.navbar .menu a:hover {
+    color: #f1c40f;
+}
+
+/* Seção Hero */
+.hero {
+    background: linear-gradient(rgba(30, 63, 32, 0.85), rgba(61, 43, 31, 0.85)), url('https://unsplash.com') no-repeat center center/cover;
+    height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 3.2rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+    color: #f1c40f;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    max-width: 750px;
+    margin: 0 auto 35px auto;
+}
+
+.hero-content .btn {
+    background-color: #7a4a21; /* Marrom-terra */
+    color: #ffffff;
+    padding: 14px 35px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    display: inline-block;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.hero-content .btn:hover {
+    background-color: #5c3516;
+    transform: translateY(-2px);
+}
+
+/* Seção Importância */
+.importance-section {
+    padding: 80px 12%;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.importance-section h2 {
+    color: #1e3f20;
+    margin-bottom: 25px;
+    font-size: 2.2rem;
+}
+
+.importance-section h2::after {
+    content: '';
+    display: block;
+    width: 70px;
+    height: 4px;
+    background-color: #f1c40f;
+    margin: 12px auto 0 auto;
+    border-radius: 2px;
+}
+
+.importance-section p {
+    font-size: 1.15rem;
+    max-width: 900px;
+    margin: 0 auto;
+    color: #4a4a4a;
+}
+
+/* Seção de Cards (Flexbox) */
+.cards-section {
+    padding: 80px 5%;
+    background-color: #edf2ec; /* Fundo natural levemente esverdeado */
+    text-align: center;
+}
+
+.cards-section h2 {
+    color: #1e3f20;
+    margin-bottom: 45px;
+    font-size: 2.2rem;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; /* Permite que os cards quebrem linha se faltar espaço */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background-color: #ffffff;
+    border-top: 5px solid #7a4a21; /* Detalhe marrom superior */
+    border-radius: 10px;
+    padding: 40px 25px;
+    flex: 1;
+    min-width: 280px;
+    max-width: 360px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+.card-icon {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    color: #1e3f20;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+.card p {
+    color: #555555;
+    font-size: 1rem;
+}
+
+/* Rodapé */
+.footer {
+    background-color: #3d2b1f; /* Marrom escuro */
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 20px;
+    font-size: 0.95rem;
+}
+
+.footer p {
+    margin-bottom: 8px;
+}
+
+.footer strong {
+    color: #f1c40f;
+}
+
+/* Responsividade de Tela Média/Pequena */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-content p {
+        font-size: 1.05rem;
+    }
+
+    .importance-section {
+        padding: 50px 8%;
+    }
+
+    .cards-section {
+        padding: 50px 5%;
+    }
+}
